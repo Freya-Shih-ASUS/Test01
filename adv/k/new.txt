@@ -1,2 +1,3 @@
-Case k: new file added by dev2
+Case k: new file added by dev1 and dev2
+config: alpha
 config: beta
