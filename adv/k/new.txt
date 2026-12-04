@@ -1,0 +1,2 @@
+Case k: new file added by dev2
+config: beta
