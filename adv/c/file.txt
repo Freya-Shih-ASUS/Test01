@@ -1,6 +1,6 @@
 line 1: original
 line 2: original
-line 3: original
+line 3: changed to the same text
 line 4: original
 line 5: original
 line 6: original
