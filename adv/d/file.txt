@@ -1,6 +1,6 @@
 line 1: original
 line 2: original
-line 3: changed by dev2
+line 3: changed by dev1 + dev2
 line 4: original
 line 5: original
 line 6: original
