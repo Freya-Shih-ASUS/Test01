@@ -1,3 +1,5 @@
 case n commit 1
 case n commit 2
 case n commit 3
+case n commit 4 (after merge)
+case n commit 5 (after merge)
