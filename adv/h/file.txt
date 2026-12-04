@@ -1,10 +1,10 @@
 line 1: original
-line 2: changed by dev1
+line 2: changed by dev1 + dev2
 line 3: original
 line 4: original
-line 5: changed by dev1
+line 5: changed by dev1 + dev2
 line 6: original
 line 7: original
-line 8: changed by dev1
+line 8: changed by dev1 + dev2
 line 9: original
 line 10: original
