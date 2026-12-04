@@ -1,3 +1,4 @@
 case o commit 1
 case o commit 2
 case o commit 3
+case o commit 4 (after merge)
