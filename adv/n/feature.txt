@@ -1,1 +1,2 @@
 case n commit 1
+case n commit 2
