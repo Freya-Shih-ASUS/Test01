@@ -1,0 +1,2 @@
+Case k: new file added by dev1
+config: alpha
