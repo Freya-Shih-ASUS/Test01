@@ -1,0 +1,31 @@
+name: adv-ci
+
+# Minimal CI for the Advanced Workflow Test (cases under adv/<id>/).
+# - Fails if any adv/<id>/ci-fail.flag exists (used to force a CI failure).
+# - Runs every adv/<id>/test.sh (used for semantic-conflict checks).
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run per-case checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for f in adv/*/ci-fail.flag; do
+            echo "::error file=$f::CI fail flag present"
+            exit 1
+          done
+          for t in adv/*/test.sh; do
+            echo "Running $t"
+            bash "$t"
+          done
+          echo "All checks passed"
