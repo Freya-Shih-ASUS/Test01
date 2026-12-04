@@ -2,3 +2,4 @@ case p commit 1
 case p commit 2
 case p commit 3
 case p commit 4 (after merge)
+case p commit 5 (after merge)
