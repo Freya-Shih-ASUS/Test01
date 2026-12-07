@@ -1,0 +1,3 @@
+line 1: base
+line 2: changed by stack2 (on top of the stack1 review fix)
+line 3: base
